@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "name": "club_messenger",
+      "path": "."
+    },
+    {
+      "name": "cluborbit_packages",
+      "path": "packages"
+    }
+  ],
+  "settings": {
+    "git.autoRepositoryDetection": "subFolders",
+    "git.repositoryScanMaxDepth": 4
+  }
+}
