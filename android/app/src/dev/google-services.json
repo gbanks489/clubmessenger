@@ -1,0 +1,121 @@
+{
+  "project_info": {
+    "project_number": "765988985750",
+    "project_id": "cluborbit-dev",
+    "storage_bucket": "cluborbit-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765988985750:android:2f1ccdb75752d7fe53dbb7",
+        "android_client_info": {
+          "package_name": "com.cluborbit.app.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "765988985750-nulsdq5n9asgg46imhmbssa0bjbh01c9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cluborbit.app.dev",
+            "certificate_hash": "6ceba8160641aae918939786dfed74a72462e491"
+          }
+        },
+        {
+          "client_id": "765988985750-ps1sm89e7jkhmfmug1ft4kn1mtmimc8i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cluborbit.app.dev",
+            "certificate_hash": "f913cbd3fef494414ebd845f4bfd9fdaea175ada"
+          }
+        },
+        {
+          "client_id": "765988985750-innovmcu4insu2eoegcjfhuiitbd3nku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAL_yzbg-3Tifd0Qmw4NylApLK5L3QX0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "765988985750-665n2136da41sjc1623f6v8r57bhapg2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765988985750:android:13b0d6e01807bdef53dbb7",
+        "android_client_info": {
+          "package_name": "com.cluborbit.messenger.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "765988985750-4mg58ah7oopbk0ogpqgf1mkk84r2bvjm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cluborbit.messenger.app",
+            "certificate_hash": "fa0f185b5f666a11123d75259cca645add7c9c66"
+          }
+        },
+        {
+          "client_id": "765988985750-innovmcu4insu2eoegcjfhuiitbd3nku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAL_yzbg-3Tifd0Qmw4NylApLK5L3QX0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "765988985750-665n2136da41sjc1623f6v8r57bhapg2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765988985750:android:e93ea68e3a54ec9e53dbb7",
+        "android_client_info": {
+          "package_name": "com.cluborbit.messenger.app.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "765988985750-innovmcu4insu2eoegcjfhuiitbd3nku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAL_yzbg-3Tifd0Qmw4NylApLK5L3QX0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "765988985750-665n2136da41sjc1623f6v8r57bhapg2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

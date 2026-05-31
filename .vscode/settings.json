@@ -1,0 +1,5 @@
+{
+  "java.import.gradle.wrapper.enabled": true,
+  "git.autoRepositoryDetection": "subFolders",
+  "git.repositoryScanMaxDepth": 3
+}

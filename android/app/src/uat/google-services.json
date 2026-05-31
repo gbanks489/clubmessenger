@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "729585744479",
+    "project_id": "cluborbit-prod-493621",
+    "storage_bucket": "cluborbit-prod-493621.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729585744479:android:a248443ae4b8d8b57bb9ea",
+        "android_client_info": {
+          "package_name": "com.cluborbit.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729585744479-2vpde8mhvvm8qliq7jbkpqo3d99mfg10.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUVtRjjSvCyKoI4xucldGBiX7UG4RBGrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729585744479-2vpde8mhvvm8qliq7jbkpqo3d99mfg10.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

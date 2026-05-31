@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chat (dev)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--flavor", "dev",
+        "--dart-define=ENV_FILE=.dev.env",
+        "--dart-define=MATRIX_HOMESERVER=https://matrix.dev.cluborbit.com"
+      ]
+    },
+    {
+      "name": "Chat (uat)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--flavor", "uat",
+        "--dart-define=ENV_FILE=.uat.env",
+        "--dart-define=MATRIX_HOMESERVER=https://matrix.uat.cluborbit.com"
+      ]
+    },
+    {
+      "name": "Chat (prod)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "release",
+      "args": [
+        "--flavor", "prod",
+        "--dart-define=ENV_FILE=.prod.env",
+        "--dart-define=MATRIX_HOMESERVER=https://matrix.cluborbit.com"
+      ]
+    },
+    {
+      "name": "Chat (dev) — connected device",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--flavor", "dev",
+        "--dart-define=ENV_FILE=.dev.env",
+        "--dart-define=MATRIX_HOMESERVER=https://matrix.dev.cluborbit.com"
+      ]
+    }
+  ]
+}
